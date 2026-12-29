@@ -1,0 +1,32 @@
+title: Huqng 的个人主页
+author: Huqng 的个人主页
+url: ""
+baseurl: ""
+lang: zh-CN
+timezone: Asia/Shanghai
+description: 这里记录我的项目、技术笔记与创作。
+remote_theme: abhinavs/moonwalk@1f82b0deecdb901a6a967b6eeb8ad7b8dfcbbc8e
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+permalink: /blog/:year/:month/:day/:title/
+theme_config:
+  appearance: dark
+  appearance_toggle: true
+  show_copyright: true
+  date_format: "%Y-%m-%d"
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: zh-CN
+  - scope:
+      path: "projects"
+    values:
+      layout: post
+      lang: zh-CN
+      kind: project
+exclude: [README.md, LICENSE-Moonwalk.txt]
+
